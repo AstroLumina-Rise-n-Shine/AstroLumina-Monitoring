@@ -7,7 +7,7 @@
 # release instead:
 #
 #   helm upgrade --install prometheus-adapter prometheus-community/prometheus-adapter \
-#     -n monitoring -f values-prometheus-adapter.yaml --version 5.3.0
+#     -n monitoring -f values-prometheus-adapter.yaml --version 5.4.2
 #
 # The adapter exposes two per-pod custom metrics:
 #   api_requests_per_minute      = sum(rate(http_requests_total{route!="/health"}[2m])) * 60
